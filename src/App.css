@@ -1,0 +1,70 @@
+/* ===========================
+   Improved Table Styling
+   =========================== */
+
+.table-wrapper {
+  width: 95%;
+  margin: 0 auto;
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  font-size: 15px;
+}
+
+/* Table Header */
+.inventory-table th {
+  background: #4a90e2;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-size: 16px;
+  position: sticky;
+  top: 0;
+}
+
+/* Table Rows */
+.inventory-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* Zebra striping */
+.inventory-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover */
+.inventory-table tr:hover {
+  background-color: #eef5ff;
+}
+
+/* Highlight reorder rows */
+.reorder {
+  background-color: #fff5d6 !important;
+  color: #c47a00;
+  font-weight: 600;
+}
+
+/* Suggestion Text */
+.suggestion {
+  font-weight: 600;
+}
+
+/* Mobile Fix */
+@media (max-width: 768px) {
+  .inventory-table th,
+  .inventory-table td {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
